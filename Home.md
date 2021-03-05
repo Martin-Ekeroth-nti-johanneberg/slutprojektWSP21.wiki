@@ -14,3 +14,17 @@ Sedan ändrade jag i min databas och gjorde en många till många relations-tabe
 **Kämpat med:** Att få ut rätt data från match-databaserna och att förstå hur jag ska få denna datan till slim och html sidorna.
 
 **Nästa lektion:** Så ska jag försöka implementera matchfunktioner, altså att man faktiskt ska kunna spela dessa matcher man nu skapar.
+
+## Lektion 4
+**Har gjort:** Fixade playknappen i amtches och gjorde så att den nu redirectar in till en in_game sida där själva "spelandet" ska ske.
+
+**Kämpat med:** Fixa så att playknappen blir "disabled" när den ska vara det och "klickbar" när den ska vara det.
+
+**Nästa lektion:** Fixa catgories och frågor samt en databas för dessa. Försöka få till så att spelaren kan välja en kategori i spelandet och eventuellt även börja med fråge-spelet.
+
+## Template
+**Har gjort:** 
+
+**Kämpat med:** 
+
+**Nästa lektion:** 
