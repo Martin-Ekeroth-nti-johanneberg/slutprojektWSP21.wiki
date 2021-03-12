@@ -22,6 +22,14 @@ Sedan ändrade jag i min databas och gjorde en många till många relations-tabe
 
 **Nästa lektion:** Fixa catgories och frågor samt en databas för dessa. Försöka få till så att spelaren kan välja en kategori i spelandet och eventuellt även börja med fråge-spelet.
 
+## Lektion 5
+**Har gjort:** Gjort en category databas och integrerat den i ingame sidan.
+
+**Kämpat med:** Att få formuläret att funka med "radio buttons" så att endast ett alternativ kan väljas
+
+**Nästa lektion:** Lägga till frågor som man kan svara på och börja med själva fråge-svarandet
+
+
 ## Template
 **Har gjort:** 
 
