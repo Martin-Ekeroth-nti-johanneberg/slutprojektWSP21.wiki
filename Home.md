@@ -29,6 +29,13 @@ Sedan ändrade jag i min databas och gjorde en många till många relations-tabe
 
 **Nästa lektion:** Lägga till frågor som man kan svara på och börja med själva fråge-svarandet
 
+## Lektion 6 
+**Har gjort:** Matat in template-questions under questions databasen startat på själva "svara på questions" delen av spelet.
+
+**Kämpat med:** Att få matches databasen att uppdateras så att användarens valda kategorier och de slumpade frågorna matas in där. @match_id verkar ej funka?
+
+**Nästa lektion:** Se till att få match_id att funka eller hitta en annan metod. Komma en bra bit med fråge-svara delen
+
 
 ## Template
 **Har gjort:** 
