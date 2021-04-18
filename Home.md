@@ -36,6 +36,13 @@ Sedan ändrade jag i min databas och gjorde en många till många relations-tabe
 
 **Nästa lektion:** Se till att få match_id att funka eller hitta en annan metod. Komma en bra bit med fråge-svara delen
 
+## Lektion 7 + lite hemarbete
+**Har gjort:** 
+Nästan fixat klart med själva spelet, man kan nu välja kategori, svara på frågorna - score uppdateras och frågorna sparas så motståndaren kan spela.
+**Kämpat med:** 
+Denna processen gick faktiskt väldigt smidigt, de enda errors jag fick var ett par stavfel som därmed var väldigt lätta att lösa.
+**Nästa lektion:** 
+Se till att matcherna kan ta slut - sedan uppdatera ranking och fixa en leaderboard.
 
 ## Template
 **Har gjort:** 
