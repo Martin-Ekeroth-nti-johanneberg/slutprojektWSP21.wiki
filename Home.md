@@ -39,8 +39,10 @@ Sedan ändrade jag i min databas och gjorde en många till många relations-tabe
 ## Lektion 7 + lite hemarbete
 **Har gjort:** 
 Nästan fixat klart med själva spelet, man kan nu välja kategori, svara på frågorna - score uppdateras och frågorna sparas så motståndaren kan spela.
+
 **Kämpat med:** 
 Denna processen gick faktiskt väldigt smidigt, de enda errors jag fick var ett par stavfel som därmed var väldigt lätta att lösa.
+
 **Nästa lektion:** 
 Se till att matcherna kan ta slut - sedan uppdatera ranking och fixa en leaderboard.
 
