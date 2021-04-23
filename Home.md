@@ -46,6 +46,16 @@ Denna processen gick faktiskt väldigt smidigt, de enda errors jag fick var ett 
 **Nästa lektion:** 
 Se till att matcherna kan ta slut - sedan uppdatera ranking och fixa en leaderboard.
 
+## Lektion 8
+**Har gjort:** 
+Fixat "klart" spelet, finns lite att finslipa förstås, men prioriterar andra funktioner och sidor just nu. Startar leaderboard sidan
+
+**Kämpat med:** 
+Att sortera användarna i hashen så att de kommer i rätt ordning till leaderboards sidan.
+
+**Nästa lektion/ göra hemma:** 
+Fixa leaderboards och profile-sidan, dokumentera och bugghantering
+
 ## Template
 **Har gjort:** 
 
